@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus Coffee | Student Demo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="brand"><span class="brand-icon">☕</span><span>Nexus Coffee</span><small>Java · Maven · Tomcat</small></header>
+    <div class="illustration" aria-hidden="true"><span>☕</span><div>Freshly brewed, just for you</div></div>
+    <section class="content">
+      <p class="eyebrow">STUDENT PROJECT</p>
+      <h1>Order your coffee</h1>
+      <label for="drink">Choose your drink</label>
+      <select id="drink">
+        <option value="Latte" data-cents="450">Latte — $4.50</option>
+        <option value="Cappuccino" data-cents="475">Cappuccino — $4.75</option>
+        <option value="Espresso" data-cents="300">Espresso — $3.00</option>
+        <option value="Mocha" data-cents="525">Mocha — $5.25</option>
+      </select>
+      <div class="quantity-header"><span>Quantity</span><span>Price each: <b id="unitPrice">$4.50</b></span></div>
+      <div class="quantity">
+        <button type="button" id="minus" aria-label="Decrease quantity">−</button>
+        <strong id="qty">1</strong>
+        <button type="button" id="plus" aria-label="Increase quantity">+</button>
+      </div>
+      <div class="total"><span>Total</span><strong id="total">$4.50</strong></div>
+      <button type="button" id="pay">Place demo order</button>
+      <div id="result" role="status" aria-live="polite"></div>
+      <p class="footnote">Training demo only. No payments are processed. Prices exclude tax.</p>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
