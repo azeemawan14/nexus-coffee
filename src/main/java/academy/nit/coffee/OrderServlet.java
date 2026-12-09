@@ -61,7 +61,7 @@ public class OrderServlet extends HttpServlet {
             );
 
             response.getWriter().write(
-                "{\"error\":\"Invalid drink or quantity (1-20)\"}"
+                "{\"error\":\"Invalid drink or quantity (1-50)\"}"
             );
         }
     }
