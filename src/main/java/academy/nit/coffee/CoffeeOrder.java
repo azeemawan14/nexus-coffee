@@ -37,9 +37,9 @@ public final class CoffeeOrder {
     // Calculate the total price
     public static int totalCents(String drink, int quantity) {
 
-        if (quantity < 1 || quantity > 20) {
+        if (quantity < 1 || quantity > 50) {
             throw new IllegalArgumentException(
-                "Quantity must be between 1 and 20"
+                "Quantity must be between 1 and 50"
             );
         }
 
